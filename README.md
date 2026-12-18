@@ -5,6 +5,8 @@ Gabriel Augusto Nunes Carneiro
 
 # Descrição #
 
-Projeto "Secretaria Online" desenvolvido para a universidade Unicesumar de Curitiba.
+Project: "Secretaria Online"
 
-Tem como objetivo facilitar processos internos e diminuir filas de espera.
+Developed for Unicesumar University in Curitiba.
+
+Its objective is to streamline internal processes and reduce wait times.
